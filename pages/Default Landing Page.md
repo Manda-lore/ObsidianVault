@@ -10,3 +10,4 @@ sort by due
 ---
 
 - [ ] Example todo #todo
+[[ShortTermMemory]]
